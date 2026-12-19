@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rottenpickles – Filmrecensioner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a href="index.html" class="logo">Rottenpickles</a>
+
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="Search movies..." aria-label="Sök film">
+    </div>
+
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="Öppna meny">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Movies</a>
+      <a href="topplistor.html">Topplistor</a>
+      <a href="#streaming">Streaming</a>
+      <a href="#series">TV Series</a>
+    </nav>
+  </header>
+
+  <!-- Genrerad -->
+  <div class="genre-bar">
+    <span class="genre-label">Genres:</span>
+    <button class="genre-btn active" data-genre="all">All</button>
+    <button class="genre-btn" data-genre="action">Action</button>
+    <button class="genre-btn" data-genre="scifi">Sci-Fi</button>
+    <button class="genre-btn" data-genre="horror">Horror</button>
+    <button class="genre-btn" data-genre="drama">Drama</button>
+  </div>
+
+  <!-- Huvudinnehåll -->
+  <main class="container">
+
+    <!-- Movies in Theaters -->
+    <section class="card-section">
+      <h1>Movies in Theaters</h1>
+      <div class="movie-grid" id="movieGrid">
+
+        <article class="movie-card" data-genre="scifi" data-title="Avengers: Doomsday" data-id="doomsday">
+          <a href="recension.html?film=doomsday" class="poster-box">
+            <img src="images/doomsday.jpg" alt="Avengers: Doomsday filmaffisch">
+          </a>
+          <h3><a href="recension.html?film=doomsday">Avengers: Doomsday</a></h3>
+          <p class="score">🥒 84%</p>
+          <button class="watchlist-btn">+ Watchlist</button>
+        </article>
+
+        <article class="movie-card" data-genre="action" data-title="Dune: Part Two" data-id="dune">
+          <a href="recension.html?film=dune" class="poster-box">
+            <img src="images/dune.jpg" alt="Dune: Part Two filmaffisch">
+          </a>
+          <h3><a href="recension.html?film=dune">Dune: Part Two</a></h3>
+          <p class="score">🥒 92%</p>
+          <button class="watchlist-btn">+ Watchlist</button>
+        </article>
+
+        <article class="movie-card" data-genre="horror" data-title="Nosferatu" data-id="nosferatu">
+          <a href="recension.html?film=nosferatu" class="poster-box">
+            <img src="images/nosferatu.jpg" alt="Nosferatu filmaffisch">
+          </a>
+          <h3><a href="recension.html?film=nosferatu">Nosferatu</a></h3>
+          <p class="score">🥒 85%</p>
+          <button class="watchlist-btn">+ Watchlist</button>
+        </article>
+
+        <article class="movie-card" data-genre="drama" data-title="Oppenheimer" data-id="oppenheimer">
+          <a href="recension.html?film=oppenheimer" class="poster-box">
+            <img src="images/oppenheimer.jpg" alt="Oppenheimer filmaffisch">
+          </a>
+          <h3><a href="recension.html?film=oppenheimer">Oppenheimer</a></h3>
+          <p class="score">🥒 93%</p>
+          <button class="watchlist-btn">+ Watchlist</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Senaste nytt -->
+    <section class="news-box">
+      <h2>Senaste nytt</h2>
+      <ul>
+        <li><span>Ny recension ute: Dune: Part Two håller trycket hela vägen.</span> <small>Idag</small></li>
+        <li><span>Hösten på bio bjuder på både tung sci-fi och lågmäld skräck.</span> <small>2 dagar sedan</small></li>
+        <li><span>Pickle-skalan uppdaterad: så räknas konsensus i topplistan.</span> <small>Förra veckan</small></li>
+      </ul>
+    </section>
+
+    <!-- Streaming och serier -->
+    <section class="bottom-grid">
+      <div class="list-box" id="streaming">
+        <h2>Popular Streaming Movies</h2>
+        <ul>
+          <li><span>Avengers: Endgame</span> <strong>94%</strong></li>
+          <li><span>Interstellar</span> <strong>87%</strong></li>
+          <li><span>The Batman</span> <strong>85%</strong></li>
+        </ul>
+      </div>
+
+      <div class="list-box" id="series">
+        <h2>Popular TV Series</h2>
+        <ul>
+          <li><span>IT: Welcome to Derry</span> <strong>81%</strong></li>
+          <li><span>The Last of Us</span> <strong>96%</strong></li>
+          <li><span>Severance</span> <strong>97%</strong></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rottenpickles – Corporation</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

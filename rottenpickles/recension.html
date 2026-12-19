@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dune: Part Two – Recension | Rottenpickles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a href="index.html" class="logo">Rottenpickles</a>
+
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="Search movies..." aria-label="Sök film">
+    </div>
+
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="Öppna meny">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Movies</a>
+      <a href="index.html#streaming">Streaming</a>
+      <a href="index.html#series">TV Series</a>
+      <a href="index.html#watchlist">Watchlist</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <a href="index.html" class="back-link">← Tillbaka till filmer</a>
+
+    <!-- Huvuddel -->
+    <article class="review-layout">
+      <div class="review-poster">
+        <div class="poster-box">Poster</div>
+        <div class="fact-box">
+          <h3>Fakta</h3>
+          <p><strong>Regissör:</strong> Denis Villeneuve</p>
+          <p><strong>År:</strong> 2024</p>
+          <p><strong>Speltid:</strong> 2t 46m</p>
+          <p><strong>Genre:</strong> Sci-Fi / Action</p>
+          <p><strong>Betyg:</strong> <span class="score">🥒 92%</span></p>
+        </div>
+      </div>
+
+      <div class="review-text">
+        <h1>Dune: Part Two</h1>
+        <p class="review-intro">En storslagen fortsättning som levererar både tung sci-fi och riktigt bra tempo.</p>
+        <p>Här skriver du din fulla recension. Berätta kort vad filmen handlar om utan att spoila slutet, vad som funkade bäst (t.ex. foto, musik eller skådespelare) och om det finns något som drog ner betyget.</p>
+        <p>Avsluta med en kort dom – vem borde se den här filmen?</p>
+      </div>
+    </article>
+
+    <!-- Kommentarssektion -->
+    <section class="comments-section">
+      <h2>Kommentarer</h2>
+      <p class="comment-note">Obs: Kommentarer visas bara lokalt i din webbläsare (ingen backend).</p>
+
+      <form id="commentForm" class="comment-form">
+        <label for="commentName">Namn</label>
+        <input type="text" id="commentName" placeholder="Ditt namn" required>
+
+        <label for="commentText">Kommentar</label>
+        <textarea id="commentText" rows="3" placeholder="Vad tyckte du om filmen?" required></textarea>
+
+        <button type="submit" class="submit-btn">Skicka kommentar</button>
+      </form>
+
+      <div id="commentList" class="comment-list">
+        <div class="comment-item">
+          <strong>Alex</strong>
+          <p>Grym film på bio, känslan kändes verklig!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rottenpickles – Corporation</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
